@@ -1,16 +1,14 @@
-# React + Vite
+# Nikhil Pathak — Portfolio Frontend (React + Vite + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the production-ready frontend repository for Nikhil Pathak's personal portfolio website.
 
-Currently, two official plugins are available:
+## 🎨 Theme & Aesthetic
+- **Color Palette**: Radiant Fiery Orange (`#FF5722`, `#FF7A00`, `#E63900`), warm amber, and dark obsidian charcoal (`#090A0D`, `#11131A`).
+- **Typography**: Google Fonts — Plus Jakarta Sans & Space Grotesk.
+- **Imagery**: Real photos of Nikhil from the AWS Builder Center event.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Project Scripts
+- `npm run dev`: Launch Vite local development server with HMR.
+- `npm run build`: Compile and optimize for production in `dist/`.
+- `npm run lint`: Run ESLint checks.
+- `npm run preview`: Locally preview production build.
